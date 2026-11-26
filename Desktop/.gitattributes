@@ -1,0 +1,3 @@
+*.zip filter=lfs diff=lfs merge=lfs -text
+SHP_MGN2018_INTGRD_MPIO.zip filter=lfs diff=lfs merge=lfs -text
+C:/Users/GAMER/Documents/2026-2/Ciencia_Datos/Proyecto_Datos/SHP_MGN2018_INTGRD_MPIO.zip filter=lfs diff=lfs merge=lfs -text
